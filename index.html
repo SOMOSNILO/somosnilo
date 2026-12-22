@@ -1,337 +1,317 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nilo - Convertimos intención en ventas reales</title>
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        @media (max-width:768px){
-            .stats-carousel{ display:none !important; }
-            .products-carousel{ display:flex !important; }
-            .products-carousel .carousel-arrow{ display:flex !important; align-items:center; justify-content:center; }
-            .products-grid-carousel{ position:relative; }
-            .products-grid-carousel .carousel-arrow{ display:flex !important; align-items:center; justify-content:center; }
-            .products-grid{ flex-wrap:nowrap !important; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; scrollbar-width:none; gap:0 !important; padding:10px 0; }
-            .products-grid::-webkit-scrollbar{ display:none; }
-            .product-card{ flex:0 0 100% !important; max-width:100% !important; scroll-snap-align:start; box-sizing:border-box; padding:40px 30px !important; }
-        }
-    </style>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <script src="js/main.js"></script>
-    <script src="https://www.google.com/recaptcha/api.js?render=6LfyX4csAAAAALmGDaVMruds2PMxaLfg7itK7Gn9"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nilo | Vendemos por ti, de punta a punta</title>
+<meta name="description" content="Nilo, agencia de ventas digitales del grupo RECSA, opera el embudo completo de ventas digitales: captación y conversión con IA y ejecutivos, hasta la venta efectiva. Trabajamos con Banistmo, Movistar Perú, Movistar México y Tapp de Caja Los Andes.">
+<link rel="canonical" href="https://somosnilo.com/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_LA">
+<meta property="og:url" content="https://somosnilo.com/">
+<meta property="og:title" content="Nilo | Vendemos por ti, de punta a punta">
+<meta property="og:description" content="Operamos tus ventas digitales de punta a punta: desde la pauta hasta la venta efectiva, con IA que responde al instante y ejecutivos que cierran.">
+<meta property="og:image" content="https://somosnilo.com/images/web/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/web/icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=20">
 </head>
 <body>
-	<main class="content">
-		        <!-- Navigation -->
-        <nav class="navbar">
-            <div class="logo">
-                <img src="images/logo.png" alt="Nilo Logo">
-            </div>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#productos">Productos</a></li>
-                <li><a href="#precios">Precios</a></li>
-                <li><a href="#quienes-somos">Quiénes somos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-                <li><a href="https://recsa.com/" target="_blank" rel="noopener noreferrer">Recsa</a></li>
-            </ul>
-            <div class="nav-actions">
-                <!--<a class="nav-link-button">Iniciar sesión</a>-->
-                <a href="mailto:tomas.gellona@somosnilo.com" class="btn-primary">Habla con ventas</a>
-            
-                <div class="menu-toggle" id="menu-toggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </nav>
-    <!-- Hero Section -->
-    <section class="hero-section" id="inicio">
-<!--         <div class="hero-background">
-            <img src="images/71ec6922-a7d4-4757-bc6b-558dad74041b.png" alt="Background" class="hero-bg-image">
-        </div>      -->  
+<a class="skip" href="#contenido">Ir al contenido</a>
 
-        <!-- Hero Content -->
-        
-        <div class="hero-content">
-            <h1 class="hero-title">Convertimos intención </br>en ventas reales</h1>
-            <p class="hero-subtitle">
-                Combina lo mejor de la <span class="highlight">tecnología (IA)</span> y del 
-                <span class="highlight">contacto humano</span> para cerrar ventas que hoy se quedan a medio camino.
-            </p>
-            <div class="hero-buttons">
-                <a href="#el-problema" class="btn-secondary">Cómo funciona</a>
-            </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M12 12v5M9.5 14.8 12 17.2l2.5-2.4"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.3-4-4 1.5-1.5 2.5 2.5 5-5 1.5 1.5z"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="#inicio"><img src="images/logo.png" alt="Nilo by RECSA, inicio" width="215" height="89"></a>
+    <nav class="nav__links" id="nav-links" aria-label="Principal">
+      <a href="#clientes">Clientes</a>
+      <a href="#como-funciona">Cómo trabajamos</a>
+      <a href="#quienes-somos">Quiénes somos</a>
+    </nav>
+    <a class="btn btn--main btn--small" href="mailto:contacto@somosnilo.com?subject=Contacto%20desde%20somosnilo.com">Contacto</a>
+    <button class="nav__toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="hero" id="inicio">
+    <div class="wrap hero__in">
+      <div>
+        <h1>Vendemos por ti, de punta a punta</h1>
+        <p class="hero__lead">Somos una agencia de ventas digitales que atrae a tus clientes, los atiende con <strong>IA</strong> al instante y, con nuestros <strong>ejecutivos</strong>, cierra e <strong>ingresa la venta en tus propios sistemas</strong>.</p>
+        <div class="hero__cta">
+          <a class="btn btn--main" href="mailto:contacto@somosnilo.com?subject=Quiero%20vender%20con%20Nilo">Quiero vender con Nilo</a>
+          <a class="btn btn--ghost" href="#clientes">Ver nuestros clientes</a>
         </div>
-
-        <!-- Hero Image -->
-        <div class="hero-image">
-            <img src="Fotos/portada1.png" alt="Mujer Nilo">
-        </div>
-
-
-    </section>
-
-    <!-- Mobile Info Image -->
-    <div class="mobile-info-image">
-        <img src="images/info.png" alt="Información">
+      </div>
+      <figure class="team">
+        <img class="team__foto" src="images/web/equipo.webp" alt="Ejecutivos de venta atendiendo clientes en el call center" width="1200" height="960" fetchpriority="high">
+        <figcaption>
+          <span>Autorizados por</span>
+          <img class="m-ban" src="images/web/banistmo.svg" alt="Banistmo" width="128" height="20">
+          <img class="m-mov" src="images/web/movistar.webp" alt="Movistar" width="400" height="100">
+          <img class="m-tapp" src="images/web/tapp.svg" alt="Tapp de Caja Los Andes" width="174" height="77">
+        </figcaption>
+      </figure>
     </div>
-    
-        <!-- Problem Section -->
-    <section class="problem-section" id="el-problema">
-      <span class="section-label">EL PROBLEMA</span>
-      <h2 class="section-title">Las ventas no se pierden. Se enfrían</h2>
-      <p class="section-description">
-        Aumentamos tu tasa de conversión (CRO) hasta en un 50% recuperando lo que hoy das por perdido.
-      </p>
-  
-      <div class="stats-carousel">
-        <button class="carousel-arrow left" id="stats-prev">&#10094;</button>
-    
-        <div class="stats-grid" id="stats-grid">
-          <div class="stat-item">
-            <img src="images/carrito.png" class="stat-icon">
-            <p>+70% de los carritos se abandonan</p>
-          </div>
-      
-          <div class="stat-item">
-            <img src="images/formulario.png" class="stat-icon">
-            <p>+50% de formularios quedan incompletos</p>
-          </div>
-      
-          <div class="stat-item">
-            <img src="images/personas.png" class="stat-icon">
-            <p>Un mensaje tarde es igual a no responder</p>
-          </div>
-        </div>
-    
-        <button class="carousel-arrow right" id="stats-next">&#10095;</button>
+  </section>
+
+  <section class="section section--tint" id="clientes">
+    <div class="wrap">
+      <div class="intro">
+        <h2>Con quién trabajamos</h2>
       </div>
 
-      <!-- Carrusel móvil de cards (reemplaza stats en mobile) -->
-      <div class="products-carousel">
-          <button class="carousel-arrow left" id="products-prev">&#10094;</button>
-          <div class="products-carousel-track" id="products-track">
-              <div class="products-carousel-slide">
-                  <img src="images/card_seccion/grupo1.svg" alt="Recuperación de carritos">
-              </div>
-              <div class="products-carousel-slide">
-                  <img src="images/card_seccion/grupo2.svg" alt="Widget inteligente">
-              </div>
-              <div class="products-carousel-slide">
-                  <img src="images/card_seccion/grupo3.svg" alt="Venta y Upselling">
-              </div>
+      <!-- Los botones de descarga aparecen solos cuando existe su PDF en /documentos/ -->
+      <div class="reg">
+        <article class="reg__row">
+          <div class="reg__logo"><img class="m-ban" src="images/web/banistmo.svg" alt="" width="128" height="20"></div>
+          <div>
+            <h3>Banistmo, Panamá</h3>
+            <p>Venta de préstamos personales.</p>
+            <p class="reg__estado"><svg aria-hidden="true"><use href="#i-ok"/></svg>Autorizados por Banistmo</p>
           </div>
-          <button class="carousel-arrow right" id="products-next">&#10095;</button>
+          <div class="reg__acc">
+            <a class="btn btn--main btn--small" hidden data-pdf="documentos/autorizacion-banistmo.pdf" href="documentos/autorizacion-banistmo.pdf" download aria-label="Descargar documento de distribuidor oficial de Banistmo en PDF"><svg aria-hidden="true"><use href="#i-doc"/></svg><span>Descargar documento de distribuidor oficial</span></a>
+            <a class="link" href="banistmo/">Ver nuestra página de venta</a>
+          </div>
+        </article>
+
+        <article class="reg__row">
+          <div class="reg__logo"><img src="images/web/movistar.webp" alt="" width="320" height="80"></div>
+          <div>
+            <h3>Movistar Perú</h3>
+            <p>Venta de planes móviles, portabilidad e internet hogar.</p>
+            <p class="reg__estado"><svg aria-hidden="true"><use href="#i-ok"/></svg>Autorizados por Movistar Perú</p>
+          </div>
+          <div class="reg__acc">
+            <a class="btn btn--main btn--small" hidden data-pdf="documentos/autorizacion-movistar-peru.pdf" href="documentos/autorizacion-movistar-peru.pdf" download aria-label="Descargar documento de distribuidor oficial de Movistar Perú en PDF"><svg aria-hidden="true"><use href="#i-doc"/></svg><span>Descargar documento de distribuidor oficial</span></a>
+            <a class="link" href="https://movistar-portabilidad.pe/" target="_blank" rel="noopener">Ver nuestra página de venta</a>
+          </div>
+        </article>
+
+        <article class="reg__row">
+          <div class="reg__logo"><img src="images/web/movistar.webp" alt="" width="320" height="80"></div>
+          <div>
+            <h3>Movistar México</h3>
+            <p>Venta de planes móviles y portabilidad.</p>
+            <p class="reg__estado"><svg aria-hidden="true"><use href="#i-ok"/></svg>Autorizados por Movistar México</p>
+          </div>
+          <div class="reg__acc">
+            <a class="btn btn--main btn--small" hidden data-pdf="documentos/autorizacion-movistar-mexico.pdf" href="documentos/autorizacion-movistar-mexico.pdf" download aria-label="Descargar documento de distribuidor oficial de Movistar México en PDF"><svg aria-hidden="true"><use href="#i-doc"/></svg><span>Descargar documento de distribuidor oficial</span></a>
+            <a class="link" href="portabilidadmx/">Ver nuestra página de venta</a>
+          </div>
+        </article>
+
+        <article class="reg__row">
+          <div class="reg__logo"><img class="m-tapp" src="images/web/tapp.svg" alt="" width="174" height="77"></div>
+          <div>
+            <h3>Tapp de Caja Los Andes, Chile</h3>
+            <p>Atención y acompañamiento de afiliados en el crédito digital.</p>
+            <p class="reg__estado"><svg aria-hidden="true"><use href="#i-ok"/></svg>Autorizados por Caja Los Andes</p>
+          </div>
+          <div class="reg__acc">
+            <a class="btn btn--main btn--small" hidden data-pdf="documentos/autorizacion-tapp-caja-los-andes.pdf" href="documentos/autorizacion-tapp-caja-los-andes.pdf" download aria-label="Descargar documento de distribuidor oficial de Tapp de Caja Los Andes en PDF"><svg aria-hidden="true"><use href="#i-doc"/></svg><span>Descargar documento de distribuidor oficial</span></a>
+          </div>
+        </article>
       </div>
-    </section>
-    <!-- Solution Introduction -->
-    <section class="solution-intro" id="como-funciona">
-        <span class="section-label">SOLUCIÓN</span>
-        <h2 class="section-title-left">Un orquestador inteligente de ventas</h2>
-        <p class="solution-description">
-            Nilo no es un chatbot ni una campaña automática. Es un sistema que decide quién actúa, 
-            cuándo y por qué canal, usando <span class="highlight-blue">datos, tecnología, IA, contacto 
-            humano y psicología de ventas.</span>
-        </p>
-    </section>
 
-    <!-- Solution 1: IA Orquestadora -->
-    <section class="solution-section solution-right">
-        <div class="solution-content">
-            <span class="section-label">SOLUCIÓN</span>
-            <h2>1. IA Orquestadora</h2>
-            <p>Implementación en menos de 15 días. Sin saturar a tu equipo de IT (Low-code).</p>
+      <div class="check check--in">
+        <div class="check__intro">
+          <p class="check__tag">Para personas</p>
+          <h3 class="check__title">¿Te contactamos en nombre de una de estas marcas?</h3>
+          <p>Es normal querer comprobarlo antes de contratar. Así puedes hacerlo.</p>
         </div>
-        <div class="solution-image">
-            <img src="images/f6893f2c-e2dc-4cba-bf32-8bd8f5d6ff50.jpg" alt="IA Orquestadora">
-        </div>
-    </section>
+        <ul>
+          <li><h3>Busca a la empresa en esta lista</h3><p>Son las marcas que nos autorizan a contactarte en su nombre. Si la empresa no aparece, <a href="mailto:contacto@somosnilo.com">escríbenos</a> antes de contratar.</p></li>
+          <li><h3>Cuida tus datos bancarios</h3><p>Nilo jamás va a pedirte tus contraseñas, una transferencia bancaria ni un pago por adelantado.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-    <!-- Solution 2: Multicanalidad -->
-    <section class="solution-section solution-left">
-        <div class="solution-image">
-            <img src="Fotos/seccion1.png" alt="Multicanalidad">
+  <section class="section why" id="como-funciona">
+    <div class="wrap">
+      <div class="intro">
+        <p class="intro__kicker">Las ventas no se pierden. Se enfrían</p>
+        <h2>Cómo trabajamos</h2>
+      </div>
+      <ol class="pil pil--pasos">
+        <li><span class="pil__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><h3>Captamos</h3><p>Invertimos en pauta en Meta y Google y asumimos el riesgo de atraer a tus clientes.</p></li>
+        <li><span class="pil__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1.4-4.5A8.5 8.5 0 1 1 20.5 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg></span><h3>Respondemos al instante</h3><p>Agentes de IA atienden 24/7 por WhatsApp, Instagram y web, y dejan la venta lista.</p></li>
+        <li><span class="pil__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 12.2l2.8 2.8L16.2 9.5"/></svg></span><h3>Cerramos e ingresamos</h3><p>Nuestros ejecutivos cierran y dejan la venta ingresada en tus sistemas.</p></li>
+        <li class="pil__fin"><span class="pil__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v11M15 9.3c0-1.3-1.3-2.2-3-2.2s-3 .9-3 2.2c0 2.9 6 1.6 6 4.6 0 1.3-1.3 2.3-3 2.3s-3-1-3-2.3"/></svg></span><h3>Cobramos por resultado</h3><p>Te entregamos los resultados y cobramos una comisión solo por cada venta efectiva.</p></li>
+      </ol>
+      <div class="why__cta"><a class="btn btn--main" href="mailto:contacto@somosnilo.com?subject=Quiero%20vender%20con%20Nilo">Quiero vender con Nilo</a></div>
+    </div>
+  </section>
 
-        </div>
-        <div class="solution-content">
-            <span class="section-label">SOLUCIÓN</span>
-            <h2>2. Multicanalidad</h2>
-            <p>WhatsApp, chat web, email o SMS con mensajes adaptados al contexto y momento del cliente.</p>
-        </div>
-    </section>
+  <section class="section" id="quienes-somos">
+    <div class="wrap back">
+      <div>
+        <h2>Sobre Nilo</h2>
+        <p class="back__lead">Nilo es la agencia de ventas digitales de RECSA. Trabajamos como una extensión del equipo comercial de cada marca: vendemos con su nombre, seguimos sus reglas y procesos, y cuidamos a sus clientes como propios.</p>
+        <p>Hoy vendemos telefonía, internet y crédito en Chile, Perú, México y Panamá.</p>
+        <h3 class="back__sub">Somos parte de RECSA</h3>
+        <p>RECSA es un grupo latinoamericano especializado en contactar personas a gran escala y gestionar su relación con empresas financieras y de servicios. Su experiencia es la base de cómo vendemos.</p>
+        <dl class="nums">
+          <div><dt>+50 años</dt><dd>creando y operando empresas en nuestro grupo</dd></div>
+          <div><dt>+40 años</dt><dd>contactando personas y cerrando ventas</dd></div>
+          <div><dt>+30 MM</dt><dd>de contactos mensuales activos en el grupo empresarial</dd></div>
+          <div><dt>+2.000</dt><dd>ejecutivos de contacto y cierre en el grupo</dd></div>
+        </dl>
+      </div>
+      <figure class="back__fig"><img class="back__map" src="images/latam-map.svg" width="843" height="937" loading="lazy" alt="Mapa de la presencia del grupo RECSA en México, Centroamérica y Sudamérica"><figcaption>Presencia del grupo RECSA. Nilo opera hoy en Chile, Perú, México y Panamá.</figcaption></figure>
+    </div>
+  </section>
 
-    <!-- Solution 3: Personas reales -->
-    <section class="solution-section solution-right">
-        <div class="solution-content">
-            <span class="section-label">SOLUCIÓN</span>
-            <h2>3. Personas reales</h2>
-            <p>Más de 2.000 ejecutivos reales operando en nuestro call center, distribuidos en más de 15 países.
-               Nilo deriva a humanos cuando el cierre lo amerita, con todo el contexto y la información necesaria.</p>
-        </div>
-        <div class="solution-image">
-            <img src="Fotos/seccion2.png" alt="Personas reales">
-        </div>
-    </section>
+</main>
 
-    <!-- Products Section -->
-    <section class="products-section" id="productos">
-        <span class="section-label">NUESTROS PRODUCTOS</span>
-        <h2 class="product-section-title">Cómo convertimos intención en ventas</h2>
+<footer class="foot" id="contacto">
+  <div class="wrap">
+    <div class="foot__top">
+      <img src="images/logo.png" alt="Nilo by RECSA" width="215" height="89" loading="lazy">
+      <div><h2>Empresa</h2><ul><li><a href="#quienes-somos">Sobre Nilo</a></li><li><a href="#clientes">Clientes</a></li><li><a href="https://recsa.com/" target="_blank" rel="noopener">Sobre RECSA</a></li></ul></div>
+      <div><h2>Contacto</h2><ul><li><a href="mailto:contacto@somosnilo.com">contacto@somosnilo.com</a></li><li><a href="tel:+56973860069">+56 9 7386 0069</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="#terminos" data-legal-open="terminos">Términos y condiciones</a></li><li><a href="#cookies" data-legal-open="cookies">Política de cookies</a></li></ul></div>
+    </div>
+    <address>© 2026 Agencia Nilo S.A. · RUT 76.127.597-6<br>Huérfanos 812, Entre Piso, Santiago, Región Metropolitana, Chile</address>
+  </div>
+</footer>
 
-        <div class="products-grid-carousel">
-            <button class="carousel-arrow left" id="grid-prev">&#10094;</button>
-            <div class="products-grid" id="products-grid">
-                <div class="product-card">
-                    <img src="images/59eff73a-ef8e-42f2-9558-66c9c5031d63.svg" alt="Recuperación" class="product-icon">
-                    <h3>Recuperación de carritos</h3>
-                    <p>Seguimiento inteligente de carritos abandonados, activando el mejor canal y mensaje para cerrar la venta.</p>
-                </div>
+    <!-- Legal: Términos y condiciones (pop-up, enlace directo: /#terminos) -->
+    <dialog class="legal-modal" id="terminos" aria-labelledby="terminos-title">
+        <div class="legal-modal__inner">
+            <header class="legal-modal__header">
+                <h2 id="terminos-title">Términos y condiciones de uso</h2>
+                <button type="button" class="legal-modal__close" data-legal-close aria-label="Cerrar">&times;</button>
+            </header>
+            <div class="legal-modal__body">
+                <p class="legal-modal__updated">Última actualización: 22 de diciembre de 2026</p>
 
-                <div class="product-card">
-                    <img src="images/86d38fa1-457a-413c-8579-1879c1da627c.svg" alt="Ventas" class="product-icon">
-                    <h3>Widget inteligente</h3>
-                    <p>Widget flotante que se integra en la web para asistir a los usuarios en tiempo real, justo cuando lo necesitan.</p>
-                </div>
+                <h3>1. Identificación del titular</h3>
+                <p>El sitio web <strong>somosnilo.com</strong> (el "Sitio") es operado por <strong>Agencia Nilo S.A.</strong> ("Nilo"), RUT 76.127.597-6, con domicilio en Huérfanos 812, Entre Piso, Santiago, Región Metropolitana, Chile. Correo de contacto: <a href="mailto:contacto@somosnilo.com">contacto@somosnilo.com</a>.</p>
 
-                <div class="product-card">                
-                    <img src="images/c27f0f8d-4c9a-43a6-9594-c38db6419214.svg" alt="Widget" class="product-icon">
-                    <h3>Venta & Upselling</h3>
-                    <p>Contactos proactivos para maximizar el ticket y margen incremental de ventas durante el ciclo de vida del usuario.</p>
-                </div>
-            </div>
-            <button class="carousel-arrow right" id="grid-next">&#10095;</button>
-        </div>
+                <h3>2. Aceptación</h3>
+                <p>El acceso y uso del Sitio implica la aceptación de estos Términos y condiciones. Si no está de acuerdo con ellos, le pedimos no utilizar el Sitio.</p>
 
-        <div class="implementation-banner">
-            <p>Implementación rápida · No-code o low-code · Integración simple.</p>
-            <p>Pensado para empresas medianas y grandes que necesitan resultados, no experimentos.</p>
-        </div>
-    </section>
+                <h3>3. Objeto del Sitio</h3>
+                <p>El Sitio tiene fines informativos y presenta los servicios de Nilo: captación y conversión de ventas digitales, que combinan tecnología, inteligencia artificial y atención de ejecutivos. La información publicada no constituye una oferta vinculante. La contratación de servicios se rige por el contrato o propuesta comercial que se suscriba en cada caso.</p>
 
-    <!-- Trust Section -->
-    <section class="trust-section" id="quienes-somos">
-        <div class="trust-layout">
-            <div class="trust-left">
-                <span class="section-label">POR QUÉ CONFIAR EN NILO</span>
-                <h2>Entendemos el comportamiento humano a escala</h2>
-
-                <div class="trust-stats">
-                    <div class="trust-stat">
-                        <h3>+50 años</h3>
-                        <p>creando y operando empresas en nuestro grupo</p>
-                    </div>
-                    <div class="trust-stat">
-                        <h3>+40 años</h3>
-                        <p>contactando personas y cerrando ventas</p>
-                    </div>
-                    <div class="trust-stat">
-                        <h3>+30MM</h3>
-                        <p>contactos mensuales activos en el grupo empresarial</p>
-                    </div>
-                    <div class="trust-stat">
-                        <h3>+2.000</h3>
-                        <p>expertos en cierre + tecnología de última generación</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="trust-map" aria-hidden="true">
-                <img src="images/latam-map.svg" alt="" loading="lazy">
-            </div>
-        </div>
-    </section>
-
-    <!-- Pricing Section -->
-    <section class="pricing-section" id="precios">
-        <div class="pricing-image">
-            <img src="images/805bb695-e9df-4d5f-8c31-2c4f8f8fc965.jpg" alt="Pago por resultados">
-        </div>
-        <div class="pricing-content">
-            <span class="section-label">CÓMO COBRAMOS</span>
-            <h2>Pago por resultados</h2>
-            <p>Nuestro éxito está unido al tuyo. Cobramos una comisión sobre el margen que nosotros mismos generamos.</p>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <h2>Cuando el cliente estaba listo, nadie estaba ahí.</h2>
-        <p>Con Nilo, llegas justo a tiempo.</p>
-        <a href="mailto:tomas.gellona@somosnilo.com" class="btn-primary">Habla con ventas</a>
-
-        <div class="cta-graphics">
-            <img src="images/5dc3e8c2-8c9e-403d-af23-668b2c241deb.svg" alt="Graphic 1">
-            <img src="images/a329c99e-af55-4631-83eb-dea160447bcf.svg" alt="Graphic 2">
-            <img src="images/1fd2c81f-51bd-4842-8ae8-dd1ab552107d.svg" alt="Graphic 3">
-            <img src="images/aa603d1a-ee54-49e8-ae71-9cfa85377a7b.svg" alt="Graphic 4">
-        </div>
-    </section>
-  </main>
-    <!-- Footer -->
-    <footer class="footer" id="contacto">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <img src="images/logo.png" alt="Nilo by Recsa" loading="lazy">
-            </div>
-            <div class="footer-column">
-                <h4>EMPRESA</h4>
+                <h3>4. Uso permitido</h3>
+                <p>El usuario se compromete a utilizar el Sitio de forma lícita y de buena fe, y a no:</p>
                 <ul>
-                    <li><a href="#quienes-somos">Sobre Nilo</a></li>
-                    <li><a href="https://recsa.com/" target="_blank" >Sobre Recsa</a></li>
+                    <li>Realizar acciones que dañen, sobrecarguen o impidan el funcionamiento del Sitio.</li>
+                    <li>Intentar acceder sin autorización a sistemas, cuentas o información de Nilo o de terceros.</li>
+                    <li>Utilizar medios automatizados para extraer contenido o para enviar mensajes a través de los canales de contacto.</li>
+                    <li>Suplantar la identidad de otra persona o entregar información falsa.</li>
                 </ul>
-            </div>
 
-            <div class="footer-column">
-                <h4>CONTACTO</h4>
-                <ul>
-                    <li><a href="mailto:contacto@somosnilo.com">contacto@somosnilo.com</a></li>
-                </ul>
-            </div>
+                <h3>5. Canales de contacto</h3>
+                <p>El Sitio permite contactar a Nilo por correo electrónico, y algunas páginas de campaña del mismo dominio, por WhatsApp. Al iniciar una conversación, el usuario acepta que Nilo responda por el mismo canal para atender su consulta. Nilo no enviará comunicaciones comerciales sin el consentimiento del usuario, y este podrá pedir en cualquier momento que no se le contacte nuevamente, respondiendo al mensaje o escribiendo a <a href="mailto:contacto@somosnilo.com">contacto@somosnilo.com</a>.</p>
+                <p>El uso de WhatsApp se rige además por los términos y la política de privacidad de WhatsApp LLC / Meta Platforms, Inc.</p>
 
-            <div class="footer-column">
-                <h4>LEGAL</h4>
-                <ul>
-                    <li><a>Término y condiciones</a></li>
-                    <li><a>Políticas de cookies</a></li>
-                </ul>
-            </div>
+                <h3>6. Datos personales</h3>
+                <p>Los datos personales que el usuario entregue voluntariamente (por ejemplo, nombre, correo, teléfono y contenido de su consulta) se tratarán solo para responder su solicitud y gestionar la relación comercial, conforme a la Ley N° 19.628 sobre Protección de la Vida Privada y a la normativa de protección de datos vigente en Chile. Nilo no vende ni cede estos datos a terceros con fines comerciales.</p>
+                <p>El titular de los datos puede ejercer sus derechos de acceso, rectificación, cancelación/supresión, oposición y, cuando corresponda, portabilidad, escribiendo a <a href="mailto:contacto@somosnilo.com">contacto@somosnilo.com</a>. El uso de cookies se describe en la <a href="#cookies" data-legal-open="cookies">Política de cookies</a>.</p>
 
-        </div>
+                <h3>7. Propiedad intelectual</h3>
+                <p>Los contenidos del Sitio (textos, marcas, logotipos, imágenes, diseño y código) pertenecen a Nilo o a sus licenciantes y están protegidos por la legislación de propiedad intelectual e industrial. No se permite reproducirlos, distribuirlos ni modificarlos sin autorización previa y por escrito.</p>
 
-        <div id="recsa" aria-hidden="true"></div>
+                <h3>8. Enlaces a sitios de terceros</h3>
+                <p>El Sitio puede contener enlaces a sitios de terceros, como RECSA, WhatsApp, Google o los clientes que representa. Nilo no controla esos sitios y no es responsable de sus contenidos ni de sus políticas de privacidad.</p>
 
-        <div class="footer-bottom">
-            <address class="footer-legal">
-                <p>© 2026 Agencia Nilo S.A. · RUT 76.127.597-6</p>
-                <p>Huérfanos 812, Entre Piso, Santiago, Región Metropolitana, Chile</p>
-                <p>Teléfono: <a href="tel:+56973860069">+56 9 7386 0069</a> · Email: <a href="mailto:contacto@somosnilo.com">contacto@somosnilo.com</a></p>
-            </address>
-            <div class="social-links">
-                <a aria-label="Facebook">
-                    <img src="images/cc14c202-35b3-4c5e-94bd-4a1a819bd60a.svg" alt="Facebook">
-                </a>
-                <a aria-label="Instagram">
-                    <img src="images/instagram.svg" alt="Instagram">
-                </a>
-                <a aria-label="LinkedIn">
-                    <img src="images/69634764-4734-4b5f-85a9-558271856274.svg" alt="LinkedIn">
-                </a>
-                <a aria-label="YouTube">
-                    <img src="images/7b1f4d06-610f-4143-b61d-41cd6a9bb1a9.svg" alt="YouTube">
-                </a>
+                <h3>9. Responsabilidad</h3>
+                <p>Nilo procura que la información del Sitio sea correcta y que esté disponible de forma continua, pero no garantiza la ausencia de errores o interrupciones. En la medida permitida por la ley, Nilo no responde por daños derivados del uso del Sitio o de la imposibilidad de usarlo.</p>
+
+                <h3>10. Modificaciones</h3>
+                <p>Nilo puede modificar estos Términos y condiciones en cualquier momento. La versión vigente es la publicada en el Sitio, con su fecha de última actualización.</p>
+
+                <h3>11. Ley aplicable y jurisdicción</h3>
+                <p>Estos Términos y condiciones se rigen por las leyes de la República de Chile. Cualquier controversia se someterá a los tribunales ordinarios de justicia de la ciudad de Santiago, sin perjuicio de los derechos que la ley reconozca a los consumidores.</p>
             </div>
         </div>
-    </footer>
+    </dialog>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="#" id="whatsapp-float" class="whatsapp-float" aria-label="Chat por WhatsApp">
-        <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff" xmlns="http://www.w3.org/2000/svg">
-            <path d="M16.07 2.004c-7.732 0-14 6.268-14 14 0 2.475.647 4.9 1.877 7.04L2 30l7.182-1.884A13.94 13.94 0 0 0 16.07 30c7.732 0 14-6.268 14-14s-6.268-13.996-14-13.996zm0 25.49c-2.204 0-4.364-.586-6.254-1.693l-.448-.266-4.26 1.118 1.135-4.152-.292-.427a11.48 11.48 0 0 1-1.86-6.21c0-6.33 5.155-11.486 11.48-11.486 6.33 0 11.486 5.155 11.486 11.486 0 6.33-5.156 11.482-11.486 11.482zm6.682-8.596c-.366-.183-2.164-1.067-2.498-1.188-.334-.122-.577-.183-.82.183-.244.366-.943 1.188-1.156 1.432-.213.244-.426.274-.792.091-.366-.183-1.545-.569-2.943-1.816-1.087-.97-1.82-2.164-2.034-2.53-.213-.366-.023-.563.16-.746.165-.164.366-.427.548-.64.183-.214.244-.366.366-.61.122-.244.061-.457-.03-.64-.092-.183-.82-1.98-1.123-2.712-.295-.71-.596-.614-.82-.626l-.7-.013c-.244 0-.64.091-.974.457-.335.366-1.28 1.25-1.28 3.053 0 1.803 1.31 3.545 1.493 3.79.183.244 2.58 3.94 6.252 5.53.874.377 1.556.602 2.088.77.877.279 1.675.24 2.305.145.703-.105 2.164-.883 2.47-1.737.304-.853.304-1.585.213-1.737-.091-.152-.334-.244-.7-.427z"/>
-        </svg>
-    </a>
+    <!-- Legal: Política de cookies (pop-up, enlace directo: /#cookies) -->
+    <dialog class="legal-modal" id="cookies" aria-labelledby="cookies-title">
+        <div class="legal-modal__inner">
+            <header class="legal-modal__header">
+                <h2 id="cookies-title">Política de cookies</h2>
+                <button type="button" class="legal-modal__close" data-legal-close aria-label="Cerrar">&times;</button>
+            </header>
+            <div class="legal-modal__body">
+                <p class="legal-modal__updated">Última actualización: 22 de diciembre de 2026</p>
+
+                <h3>1. ¿Qué son las cookies?</h3>
+                <p>Las cookies son pequeños archivos que un sitio web guarda en el navegador del usuario para recordar información sobre su visita. Pueden ser propias (instaladas por el sitio que se visita) o de terceros (instaladas por otros servicios integrados en el sitio).</p>
+
+                <h3>2. Cookies que utiliza este sitio</h3>
+                <p>somosnilo.com, operado por Agencia Nilo S.A., <strong>no instala cookies en su página principal</strong>. Algunas páginas de campaña dentro del mismo dominio, como somosnilo.com/portabilidadmx, sí usan herramientas de medición y publicidad de terceros:</p>
+                <div class="legal-table-wrap">
+                    <table class="legal-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Cookie / servicio</th>
+                                <th scope="col">Proveedor</th>
+                                <th scope="col">Finalidad</th>
+                                <th scope="col">Tipo</th>
+                                <th scope="col">Duración</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Google Tag Manager</td>
+                                <td>Google LLC</td>
+                                <td>Administrar las etiquetas de medición de las páginas de campaña.</td>
+                                <td>Medición, de terceros</td>
+                                <td>Según las etiquetas activas</td>
+                            </tr>
+                            <tr>
+                                <td>Meta Pixel (_fbp)</td>
+                                <td>Meta Platforms, Inc.</td>
+                                <td>Medir visitas y clics a WhatsApp desde los anuncios, y optimizar las campañas.</td>
+                                <td>Publicidad, de terceros</td>
+                                <td>Hasta 90 días</td>
+                            </tr>
+                            <tr>
+                                <td>Google Fonts</td>
+                                <td>Google LLC</td>
+                                <td>Cargar la tipografía del Sitio. No instala cookies, pero el navegador envía a Google datos técnicos de la conexión, como la dirección IP.</td>
+                                <td>Técnica, de terceros</td>
+                                <td>No aplica</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Google y Meta tratan estos datos según sus propias políticas: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a> y <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta</a>. Más información sobre cómo usa Google las cookies: <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/cookies</a>.</p>
+
+                <h3>3. WhatsApp</h3>
+                <p>Al hacer clic en un botón de WhatsApp de las páginas de campaña, el usuario es redirigido a WhatsApp (Meta Platforms, Inc.). Desde ese momento, el tratamiento de datos y el uso de cookies se rigen por las políticas de WhatsApp y Meta, no por esta política.</p>
+
+                <h3>4. Cómo gestionar o desactivar las cookies</h3>
+                <p>El usuario puede bloquear o eliminar las cookies desde la configuración de su navegador (Chrome, Safari, Firefox, Edge, entre otros). El Sitio y el contacto por WhatsApp seguirán funcionando.</p>
+
+                <h3>5. Cambios en esta política</h3>
+                <p>Si incorporamos nuevas cookies de analítica o publicidad, actualizaremos esta política y, cuando corresponda, solicitaremos el consentimiento del usuario antes de activarlas.</p>
+
+                <h3>6. Contacto</h3>
+                <p>Para consultas sobre esta política o sobre el tratamiento de sus datos, escriba a <a href="mailto:contacto@somosnilo.com">contacto@somosnilo.com</a>. Consulte también nuestros <a href="#terminos" data-legal-open="terminos">Términos y condiciones</a>.</p>
+            </div>
+        </div>
+    </dialog>
+
+<script src="js/site.js?v=3"></script>
 </body>
 </html>
