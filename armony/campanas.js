@@ -83,6 +83,56 @@ window.ARMONY = {
       boton: "Solicitar mi evaluación",
       ley: "Crédito sujeto a evaluación. Pago en cuotas.",
       mensaje: "Hola, vi el anuncio «A cualquiera se le desordena un año» y quiero solicitar mi evaluación para un Crédito Armony."
+    },
+
+    /* ---- Versiones por grupo etario. Mismo diseño; cambian la narrativa y la foto.
+       El texto y el código no mencionan la edad, porque el cliente los ve.
+       porCanal: en Meta, Google y sin canal dice "Armony compró deudas de estas empresas";
+       solo con -mailing al final del utm_content (o utm_medium=email o mailing) dice "Armony compró tu deuda". ---- */
+    // 65+ · dueños de casa, activos, apoyan a su familia; usan WhatsApp pero pocos hacen trámites por internet
+    "disfruta-a-los-tuyos": {
+      titulo: "Cierra esa historia y disfruta a los tuyos.", subrayado: "disfruta a los tuyos.",
+      beneficios: ["Una ejecutiva te guía", "Sin trámites en internet", "Sin claves ni pagos por adelantado"],
+      letraGrande: true,
+      porCanal: true,
+      destacado: null,
+      foto: "img/edad-65.webp", fotoAlt: "Abuela sirviendo té en la once junto a su marido y su nieta", fotoPos: "50% 24%",
+      boton: "Hablar por WhatsApp",
+      ley: "Crédito sujeto a evaluación. Pago en cuotas.",
+      mensaje: "Hola, vi el anuncio «Cierra esa historia y disfruta a los tuyos» y quiero que me ayuden a consultar mi Crédito Armony."
+    },
+    // 55-64 · siguen trabajando y miran la jubilación; muchos aún con hijos adultos en casa
+    "proxima-etapa": {
+      titulo: "Empieza tu próxima etapa con las cuentas al día.", subrayado: "con las cuentas al día.",
+      beneficios: ["Cierras la deuda en un solo paso", "Una ejecutiva te acompaña", "Sin claves ni pagos por adelantado"],
+      porCanal: true,
+      destacado: null,
+      foto: "img/edad-55.webp", fotoAlt: "Hombre en el taller de carpintería de su casa", fotoPos: "50% 12%",
+      boton: "Solicitar mi evaluación",
+      ley: "Crédito sujeto a evaluación. Pago en cuotas.",
+      mensaje: "Hola, vi el anuncio «Empieza tu próxima etapa con las cuentas al día» y quiero solicitar mi evaluación para un Crédito Armony."
+    },
+    // 45-54 · sostienen a hijos y a padres; es la edad con la mora promedio más alta
+    "ahora-te-toca": {
+      titulo: "Sacas a todos adelante. Ahora te toca a ti.", subrayado: "Ahora te toca a ti.",
+      beneficios: ["Cierras la deuda en un solo paso", "Dinero de libre disposición", "100% online, por WhatsApp"],
+      porCanal: true,
+      destacado: null,
+      foto: "img/edad-45.webp", fotoAlt: "Mujer tomando té en su cocina; detrás, su hijo estudia junto a la abuela", fotoPos: "50% 58%",
+      boton: "Solicitar mi evaluación",
+      ley: "Crédito sujeto a evaluación. Pago en cuotas.",
+      mensaje: "Hola, vi el anuncio «Sacas a todos adelante. Ahora te toca a ti» y quiero solicitar mi evaluación para un Crédito Armony."
+    },
+    // 35-44 · hijos chicos, dividendo o arriendo; la mayor deuda y carga financiera está entre 40 y 45
+    "la-casa-los-ninos-y-tu": {
+      titulo: "La casa, los niños y también tú.", subrayado: "también tú.",
+      beneficios: ["Ordenas la deuda y te queda dinero", "100% online, por WhatsApp", "Sin claves ni pagos por adelantado"],
+      porCanal: true,
+      destacado: null,
+      foto: "img/edad-35.webp", fotoAlt: "Familia jugando con bloques en el living de su casa", fotoPos: "50% 62%",
+      boton: "Consulta tu opción en WhatsApp",
+      ley: "Crédito sujeto a evaluación. Pago en cuotas.",
+      mensaje: "Hola, vi el anuncio «La casa, los niños y también tú» y quiero consultar mi opción de Crédito Armony."
     }
   }
 };
